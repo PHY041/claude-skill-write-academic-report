@@ -129,3 +129,7 @@ Adapted for thesis:
 ## License
 
 MIT
+
+---
+
+Built by Haoyang Pang, founder of [Canlah AI](https://canlah.ai/?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-write-academic-report).
